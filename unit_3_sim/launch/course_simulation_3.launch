@@ -1,6 +1,6 @@
 <launch>
   <!-- simulation   -->
-  <include file="$(find worlds_tc)/launch/low_poly_forest.launch" />
+  <include file="$(find worlds_tc)/launch/low_poly_forest_opencv.launch" />
 
   <!-- robot -->
   <include file="$(find tc_worlds_robots)/launch/spawn_hector.launch" >
