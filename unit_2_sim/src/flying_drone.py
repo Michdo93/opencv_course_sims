@@ -27,13 +27,13 @@ class Flying():
 
     def move_drone(self):
         while not self.ctrl_c:
-            print(self.a)
+            #print(self.a)
             if self.a < 3.0:
                 self.cmd.linear.z = 0.27
-                print("moving")
+                #print("moving")
             if self.a >= 3.00:
                 self.cmd.linear.z = 0.0
-                print("stopped")
+                #print("stopped")
             self.cmd.angular.z = 0.04
             self.hector_vel_publisher.publish(self.cmd)
             self.rate.sleep()
