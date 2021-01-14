@@ -33,22 +33,22 @@
     <!-- Person 1 -->  
 
 
-   <include file="$(find person_sim)/launch/spawn_standing_person5.launch">
+   <!-- <include file="$(find person_sim)/launch/spawn_standing_person5.launch">
     <arg name="x" value="4.0"/>
     <arg name="y" value="1.0"/>
     <arg name="z" value="0.01"/>
     <arg name="yaw" value="3.14" />
-   </include>
+   </include> -->
     
    <!-- Person 2 -->  
 
 
-   <include file="$(find person_sim)/launch/spawn_standing_person2.launch">
+   <!-- <include file="$(find person_sim)/launch/spawn_standing_person2.launch">
     <arg name="x" value="6.0"/>
     <arg name="y" value="-1.0"/>
     <arg name="z" value="0.01"/>
     <arg name="yaw" value="3.14" />
-   </include>
+   </include> -->
    <!-- Person 3 -->  
 
 
