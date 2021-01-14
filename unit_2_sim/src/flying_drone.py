@@ -2,7 +2,7 @@
 
 import rospy
 from geometry_msgs.msg import Twist
-from cvg_sim_msgs.msg import Altimeter
+#from cvg_sim_msgs.msg import Altimeter
 from sensor_msgs.msg import Range
 
 class Flying():
