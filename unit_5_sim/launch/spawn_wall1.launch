@@ -12,7 +12,7 @@
     <arg name="urdf_robot_file" default="$(find artags_opencv_course)/urdf/wall1.urdf"   /> 
     <arg name="robot_name" default="wall" />
 
-    <include file ="$(find spawn_robot_tools_pkg)/launch/spawn_robot_urdf.launch">
+    <include file ="$(find spawn_robot_tools_pkg)/launch/spawn_robot_urdf_multiple.launch">
 
         <arg name="x" value = "$(arg x)" />
         <arg name="y" value = "$(arg y)" />
@@ -21,8 +21,8 @@
         <arg name="pitch" value = "$(arg pitch)" />
         <arg name="yaw" value = "$(arg yaw) "/>
 
-        <arg name="urdf_robot_file" default="$(arg urdf_robot_file)"   /> 
-        <arg name="robot_name" default="$(arg robot_name)" /> 
+        <arg name="urdf_robot_file" value="$(arg urdf_robot_file)"   /> 
+        <arg name="robot_name" value="$(arg robot_name)" /> 
     
 
 
