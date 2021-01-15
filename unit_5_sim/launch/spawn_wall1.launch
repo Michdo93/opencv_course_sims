@@ -21,8 +21,8 @@
         <arg name="pitch" value = "$(arg pitch)" />
         <arg name="yaw" value = "$(arg yaw) "/>
 
-        <arg name="urdf_robot_file" default="$(arg urdf_robot_file)"   /> 
-        <arg name="robot_name" default="$(arg robot_name)" /> 
+        <arg name="urdf_robot_file" value="$(arg urdf_robot_file)"   /> 
+        <arg name="robot_name" value="$(arg robot_name)" /> 
     
 
 
