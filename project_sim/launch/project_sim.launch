@@ -6,7 +6,8 @@
   <arg name="headless" default="false"/>
 
   <include file="$(find gazebo_ros)/launch/empty_world.launch">
-    <arg name="world_name" value="$(find project_sim)/worlds/drc_import_2.world"/>
+    <!--<arg name="world_name" value="$(find project_sim)/worlds/drc_import_2.world"/>-->
+    <arg name="world_name" value="$(find project_sim)/worlds/model.world"/>
     <arg name="debug" value="$(arg debug)" />
     <arg name="gui" value="$(arg gui)" />
     <arg name="paused" value="$(arg pause)"/>
