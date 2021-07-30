@@ -49,9 +49,9 @@
     <include>
       <uri>model://sun</uri>
     </include>
-    <include>
+    <!--<include>
       <uri>model://vrc_heightmap_1</uri>
-    </include>
+    </include>-->
     <include>
       <uri>model://grass_plane</uri>
     </include>
@@ -88,12 +88,12 @@
       <static>true</static>
       <pose>70 5 0 0 0 1.5707</pose>
     </include>
-    <include>
+    <!--<include>
       <uri>model://speed_limit_sign</uri>
       <name>speed_sign_3</name>
       <static>true</static>
       <pose>121 13 0 0 0 2.356</pose>
-    </include>
+    </include>-->
     <include>
       <uri>model://speed_limit_sign</uri>
       <name>speed_sign_4</name>
@@ -110,11 +110,11 @@
       <uri>model://house_1</uri>
       <pose>12 9.5 0 0 0 0</pose>
     </include>
-    <include>
+    <!--<include>
       <uri>model://house_1</uri>
       <name>house_1_b</name>
       <pose>129.5 46 0 0 0 1.5707</pose>
-    </include>
+    </include>-->
     <include>
       <uri>model://mailbox</uri>
       <name>mailbox_0</name>
@@ -131,7 +131,7 @@
       <uri>model://house_2</uri>
       <pose>30 -8 0 0 0 0</pose>
     </include>
-    <include>
+    <!--<include>
       <uri>model://house_2</uri>
       <name>house_2_b</name>
       <pose>77 8 0 0 0 0</pose>
@@ -154,14 +154,14 @@
       <uri>model://house_3</uri>
       <name>house_3_c</name>
       <pose>170 106 0 0 0 0</pose>
-    </include>
+    </include>-->
     <include>
       <uri>model://mailbox</uri>
       <name>mailbox_2</name>
       <static>true</static>
       <pose>59 4.45 0 0 0 0</pose>
     </include>
-    <include>
+    <!--<include>
       <uri>model://fast_food</uri>
       <static>true</static>
       <pose>95 7.0 0 0 0 0</pose>
@@ -175,7 +175,7 @@
       <uri>model://gas_station</uri>
       <static>true</static>
       <pose>135 84.8 0 0 0 0</pose>
-    </include>
+    </include>-->
     <include>
       <uri>model://lamp_post</uri>
       <name>lamp_post_1</name>
@@ -188,12 +188,12 @@
       <static>true</static>
       <pose>54 4 0 0 0 0</pose>
     </include>
-    <include>
+    <!--<include>
       <uri>model://lamp_post</uri>
       <name>lamp_post_3</name>
       <static>true</static>
       <pose>84 4 0 0 0 0</pose>
-    </include>
+    </include>-->
     <include>
       <uri>model://lamp_post</uri>
       <name>lamp_post_4</name>
@@ -206,7 +206,7 @@
       <static>true</static>
       <pose>44 -4 0 0 0 3.1415</pose>
     </include>
-    <include>
+    <!--<include>
       <uri>model://lamp_post</uri>
       <name>lamp_post_6</name>
       <static>true</static>
@@ -271,7 +271,7 @@
       <name>lamp_post_17</name>
       <static>true</static>
       <pose>141 35.5 0 0 0 -2.35</pose>
-    </include>
+    </include>-->
     <road name="main_street">
       <width>1.25</width>
       <point>0 0 0.01</point>
