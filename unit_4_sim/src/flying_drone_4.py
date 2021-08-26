@@ -37,33 +37,33 @@ class Flying():
             if self.a < 0.39:
                 self.cmd.linear.x = -1.3
             if self.a > 0.40 and self.a < 0.50:
-                self.cmd.linear.x = 0.7
+                self.cmd.linear.x = 0.5
             if self.a > 0.51 and self.a < 0.60:
-                self.cmd.linear.x = -0.2
+                self.cmd.linear.x = -0.5
             if self.a > 0.61 and self.a < 0.70:
-                self.cmd.linear.x = 0.7
+                self.cmd.linear.x = 0.5
             if self.a > 0.71 and self.a < 0.80:
-                self.cmd.linear.x = -0.2
+                self.cmd.linear.x = -0.5
             if self.a > 0.81 and self.a < 0.95:
-                self.cmd.linear.x = 0.9
+                self.cmd.linear.x = 0.5
             if self.a > 0.95 and self.a < 1.00:
-                self.cmd.linear.x = -0.2
+                self.cmd.linear.x = -0.5
             if self.a > 1.01 and self.a < 1.10:
                 self.cmd.linear.x = 0.5
             if self.a > 1.11 and self.a < 1.20:
-                self.cmd.linear.x = -0.2
+                self.cmd.linear.x = -0.5
             if self.a > 1.21 and self.a < 1.30:
                 self.cmd.linear.x = 0.5
             if self.a > 1.31 and self.a < 1.40:
-                self.cmd.linear.x = -0.34
+                self.cmd.linear.x = -0.5
             if self.a > 1.41 and self.a < 1.50:
-                self.cmd.linear.x = 0.72
+                self.cmd.linear.x = 0.5
             if self.a > 1.51 and self.a < 1.60:
-                self.cmd.linear.x = -0.29
+                self.cmd.linear.x = -0.5
             if self.a > 1.61 and self.a < 1.78:
-                self.cmd.linear.x = 0.71
+                self.cmd.linear.x = 0.5
             if self.a > 1.78 and self.a < 1.98:
-                self.cmd.linear.x = 0.08
+                self.cmd.linear.x = -0.30
             if self.a > 1.98 :
                 self.cmd.linear.x = 0.0
             
