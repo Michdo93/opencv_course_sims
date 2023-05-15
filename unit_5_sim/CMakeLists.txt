@@ -9,6 +9,7 @@ project(unit_5_sim)
 ## is used, also find other catkin packages
 find_package(catkin REQUIRED COMPONENTS
   rospy
+  gazebo_ros
 )
 
 ## System dependencies are found with CMake's conventions
